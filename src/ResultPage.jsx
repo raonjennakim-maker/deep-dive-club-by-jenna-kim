@@ -194,7 +194,7 @@ export default function ResultPage({ answers, onRestart, onHome }) {
       `#SpaceTasteFinder #공간취향테스트`
 
     if (navigator.share) {
-      try { await navigator.share({ text, title: 'Space Taste Finder 결과' }); return }
+      try { await navigator.share({ text, title: 'Deep Dive Club by Jenna Kim 결과' }); return }
       catch {}
     }
     try {
@@ -210,7 +210,7 @@ export default function ResultPage({ answers, onRestart, onHome }) {
       {/* ── Sticky Nav ──────────────────────────────────────── */}
       <nav className="rp-nav">
         <button className="rp-nav__back" onClick={onHome}>← 홈</button>
-        <span className="rp-nav__logo">Space Digging</span>
+        <span className="rp-nav__logo">Deep Dive Club</span>
         <button className="rp-nav__share" onClick={handleShare}>
           {copied ? '복사됨 ✓' : '결과 공유 ↗'}
         </button>
@@ -395,7 +395,7 @@ export default function ResultPage({ answers, onRestart, onHome }) {
       {/* ── Footer ──────────────────────────────────────────── */}
       <footer className="rp-footer">
         <div className="container rp-footer__inner">
-          <span>Space Taste Finder</span>
+          <span>Deep Dive Club by Jenna Kim</span>
           <span>Neuroarchitecture · Biophilic Design · Bitner Servicescape · Kaplan ART</span>
           <span>2026</span>
         </div>

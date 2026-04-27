@@ -110,7 +110,7 @@ export default function App() {
       {/* ░░ NAV ░░ */}
       <nav className={`lp-nav${navScrolled ? ' lp-nav--scrolled' : ''}`}>
         <div className="lp-nav__logo">
-          Space<span>Digging</span>
+          Deep Dive<span> Club</span>
         </div>
         <ul className="lp-nav__menu">
           <li><button className="lp-nav__item" onClick={() => setPage('quiz')}>Quiz</button></li>
@@ -226,7 +226,7 @@ export default function App() {
       <div className="lp-ticker" aria-hidden="true">
         <div className="lp-ticker__track">
           {[...Array(2)].flatMap((_, gi) =>
-            ['공간 취향 심리테스트', 'Space Taste Finder', '20개의 질문 · 5가지 유형', '상업 공간 · 주거 공간', '당신의 공간 언어를 발견하세요'].map((t, i) => (
+            ['공간 취향 심리테스트', 'Deep Dive Club by Jenna Kim', '20개의 질문 · 5가지 유형', '상업 공간 · 주거 공간', '당신의 공간 언어를 발견하세요'].map((t, i) => (
               <span key={`${gi}-${i}`} className="lp-ticker__item">
                 <span className="lp-ticker__dot" />
                 {t}
@@ -427,7 +427,7 @@ export default function App() {
         <div className="container">
           <div className="lp-footer__top">
             <div className="lp-footer__brand">
-              <p className="lp-footer__logo">Space<span>Digging</span></p>
+              <p className="lp-footer__logo">Deep Dive<span> Club</span></p>
               <p className="lp-footer__brand-desc">
                 공간 취향 심리테스트. 20개의 질문으로 당신이 본능적으로 끌리는 공간의 언어를 발견합니다.
               </p>
@@ -450,7 +450,7 @@ export default function App() {
             ))}
           </div>
           <div className="lp-footer__bottom">
-            <p className="lp-footer__copy">© 2026 Space Digging Program. All rights reserved.</p>
+            <p className="lp-footer__copy">© 2026 Deep Dive Club by Jenna Kim. All rights reserved.</p>
             <div className="lp-footer__legal">
               <button>이용약관</button>
               <button>개인정보처리방침</button>
